@@ -1,0 +1,2 @@
+[tool.versel]
+entrupoint = "api.webhook:handler"

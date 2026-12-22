@@ -1,0 +1,144 @@
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Python с нуля — онлайн-курс</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: #172033;
+      background: #f5f7fb;
+      font: 16px/1.6 Arial, sans-serif;
+    }
+
+    header, main, footer {
+      width: min(100% - 32px, 1000px);
+      margin: auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+    }
+
+    .logo { font-weight: 700; }
+
+    .hero {
+      margin: 30px 0;
+      padding: 64px 24px;
+      text-align: center;
+      background: white;
+      border-radius: 20px;
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0 auto 16px;
+      font-size: clamp(32px, 6vw, 54px);
+      line-height: 1.1;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 24px;
+      color: #596579;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 9px;
+      background: #2864dc;
+      color: white;
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .button:hover { background: #1e50b5; }
+
+    .details {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .card {
+      padding: 22px;
+      background: white;
+      border-radius: 14px;
+    }
+
+    .signup {
+      margin: 24px 0;
+      padding: 32px 24px;
+      text-align: center;
+      background: #e9efff;
+      border-radius: 16px;
+    }
+
+    footer {
+      padding: 24px 0;
+      color: #596579;
+      text-align: center;
+    }
+
+    @media (max-width: 650px) {
+      .details { grid-template-columns: 1fr; }
+      .hero { padding: 48px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Python с нуля</div>
+    <a href="https://t.me/lending999_bot?start=course"
+       class="button">Записаться</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Первый шаг в программировании — Python</h1>
+      <p>
+        Онлайн-курс для начинающих: разберитесь в основах
+        и создайте свой первый проект.
+      </p>
+      <a href="https://t.me/lending999_bot?start=course"
+         class="button">Узнать о курсе в Telegram</a>
+    </section>
+
+    <section class="details" aria-label="Информация о курсе">
+      <article class="card">
+        <h2>Для новичков</h2>
+        <p>Начинаем с базовых понятий и разбираем примеры по шагам.</p>
+      </article>
+
+      <article class="card">
+        <h2>Практика</h2>
+        <p>Закрепляйте темы небольшими упражнениями и проектами.</p>
+      </article>
+
+      <article class="card">
+        <h2>Онлайн</h2>
+        <p>Учитесь из дома и задавайте вопросы преподавателю.</p>
+      </article>
+    </section>
+
+    <section class="signup">
+      <h2>Хотите узнать подробности?</h2>
+      <p>Напишите боту — он расскажет, как записаться на курс.</p>
+      <a href="https://t.me/lending999_bot9?start=course"
+         class="button">Перейти к боту</a>
+    </section>
+  </main>
+
+  <footer>Лендинг Проект</footer>
+</body>
+</html>
